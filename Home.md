@@ -1,0 +1,89 @@
+
+# Tech Group Finder App Documentation
+
+## Introduction
+
+Welcome to the documentation page for the Tech Group Finder app. This wiki provides an overview of the application, its components, and how to set it up.
+
+## Table of Contents
+
+- [Introduction](#introduction)
+- [Project Overview](#project-overview)
+- [Repository Structure](#repository-structure)
+- [Running the App](#running-the-app)
+- [Configuration](#configuration)
+- [Deployment](#deployment)
+- [Contributing](#contributing)
+- [License](#license)
+
+## Project Overview
+
+The Tech Group Finder app is designed to help users discover tech groups in their area based on location, interests, or diversity groups. It utilizes Elasticsearch for efficient search capabilities, a React TypeScript frontend, and an Express.js backend.
+
+## Repository Structure
+
+The project repository is organized as follows:
+
+- `app/`: Contains the React TypeScript frontend code.
+- `docker-compose.yml`: Defines the Docker Compose configuration.
+- `nginx/`: Contains Nginx configuration files for authentication and reverse proxy.
+- `setup/`: Includes scripts and files for configuring the host system.
+- `.github/`: Houses GitHub Actions workflows for continuous integration and deployment.
+
+## Running the App
+
+To run the Tech Group Finder app locally, follow these steps:
+
+1. Clone the repository to your local machine.
+2. Install Docker and Docker Compose if not already installed.
+3. Adjust your host configuration as described in the `setup/` directory.
+4. Run `docker-compose up -d` to start the application.
+
+For detailed setup instructions, please refer to the [Setup Guide](../../wiki/Setup-Guide).
+
+## Configuration
+
+- The app can be configured using environment variables. Check the `.env` file for configuration options.
+- Elasticsearch configuration is specified in the Elasticsearch service section of the `docker-compose.yml` file.
+- Nginx configuration can be found in the `nginx/` directory.
+
+## Deployment
+
+Deploying the Tech Group Finder app to a production environment involves configuring your server and setting up a production-ready Elasticsearch cluster. For detailed deployment instructions, please refer to the [Deployment Guide](../../wiki/Deployment-Guide).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Welcome to the TechGroupFinder wiki!
