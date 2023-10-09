@@ -13,7 +13,7 @@ Welcome to the documentation page for the Tech Group Finder app. This wiki provi
 - [Running the App](#running-the-app)
 - [Configuration](#configuration)
 - [Deployment](#deployment)
-![](https://github.com/MankradoN/TechGroupFinder/blob/master/image_wiki/label_usage.png)
+[[https://github.com/MankradoN/TechGroupFinder/blob/master/image_wiki/label_usage.png)|alt=app_screenshot]]
 
 ## Project Overview
 
