@@ -18,7 +18,9 @@ Welcome to the documentation page for the Tech Group Finder app. This wiki provi
 
 ## Project Overview
 
-The Tech Group Finder app is designed to help users discover tech groups in their area based on location, interests, or diversity groups. It utilises Elasticsearch for efficient search capabilities, a React TypeScript frontend, and an Express.js backend.
+The Tech Group Finder app is designed to help users discover tech groups in their area based on location, interests, or diversity groups. It utilises Elasticsearch for efficient search capabilities, a React TypeScript frontend,a mysql database backend.
+
+![](image_wiki/Screenshot 2023-10-09 at 07.54.16.png)
 
 ## Repository Structure
 
