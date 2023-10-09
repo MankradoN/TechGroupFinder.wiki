@@ -19,7 +19,7 @@ Welcome to the documentation page for the Tech Group Finder app. This wiki provi
 
 The Tech Group Finder app is designed to help users discover tech groups in their area based on location, interests, or diversity groups. It utilises Elasticsearch for efficient search capabilities, a React TypeScript frontend,a mysql database backend.
 
-![](https://github.com/MankradoN/TechGroupFinder/blob/master/image_wiki/Screenshot%202023-10-09%20at%2007.54.16.png)
+[[https://github.com/MankradoN/TechGroupFinder/blob/master/image_wiki/data_sample.png|alt=data_sample]]
 
 ## Repository Structure
 
@@ -41,6 +41,11 @@ To run the Tech Group Finder app locally, follow these steps:
 4. Run `docker-compose up -d` to start the application.
 
 For detailed setup instructions, please refer to the [Setup Guide](../../wiki/Setup-Guide).
+
+
+## Monitoring
+[[https://github.com/MankradoN/TechGroupFinder/blob/master/image_wiki/query_analytics.png| alt=top_queries]]
+[[https://github.com/MankradoN/TechGroupFinder/blob/master/image_wiki/dashboard.png| alt=monitoring_dashboard]]
 
 ## Configuration
 
