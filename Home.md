@@ -21,17 +21,22 @@ Welcome to the documentation page for the Tech Group Finder app. This wiki provi
 
 The Tech Group Finder app is designed to help users discover tech groups in their area based on location, interests, or diversity groups. It utilises Elasticsearch for efficient search capabilities, a React TypeScript frontend,a mysql database backend.
 
+The data sample has the following attributes:
 [[https://github.com/MankradoN/TechGroupFinder/blob/master/image_wiki/data_sample.png|alt=data_sample]]
+
+CustomResultsView file processes the fields and utilises the organization_logo, name, city and url to render the app.
 
 ## Repository Structure
 
-The project repository is organised as follows:
+The project repository will organised as follows:
 
 - `app/`: Contains the React TypeScript frontend code.
 - `docker-compose.yml`: Defines the Docker Compose configuration.
 - `nginx/`: Contains Nginx configuration files for authentication and reverse proxy.
 - `setup/`: Includes scripts and files for configuring the host system.
 - `.github/`: Houses GitHub Actions workflows for continuous integration and deployment.
+
+The web application will have an Nginx front end acting as an authenticator proxy, user account management, and data storage in a MySQL database. When users log into their accounts, they will be able to access saved groups.
 
 ## Running the App
 
@@ -48,6 +53,8 @@ For detailed setup instructions, please refer to the [Setup Guide](../../wiki/Se
 ## Monitoring
 [[https://github.com/MankradoN/TechGroupFinder/blob/master/image_wiki/query_analytics.png| alt=top_queries]]
 [[https://github.com/MankradoN/TechGroupFinder/blob/master/image_wiki/dashboard.png| alt=monitoring_dashboard]]
+
+As an administrator, I have the capability to access the top queries displayed on the timeseries graph. Additionally, I can enable the dashboard to monitor the API operations' status codes, timestamps, methods, and API endpoints. This functionality is invaluable for assessing the overall performance of the application and identifying which searches are receiving the most attention. It serves as a key indicator for data trends and provides insights that help me set up alarms effectively
 
 ## Configuration
 
