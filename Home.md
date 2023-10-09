@@ -13,8 +13,7 @@ Welcome to the documentation page for the Tech Group Finder app. This wiki provi
 - [Running the App](#running-the-app)
 - [Configuration](#configuration)
 - [Deployment](#deployment)
-- [Contributing](#contributing)
-- [License](#license)
+![](image_wiki/Screenshot 2023-10-09 at 07.54.16.png)
 
 ## Project Overview
 
